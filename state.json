@@ -17,7 +17,7 @@
   },
   "7635386184070217": {
     "hostname": "katerina",
-    "online": true
+    "online": false
   },
   "7156098016045558": {
     "hostname": "natasha",
@@ -25,7 +25,7 @@
   },
   "8127761822061452": {
     "hostname": "nd-aluminium",
-    "online": false
+    "online": true
   },
   "80996627765074": {
     "hostname": "nd-dieselist",
