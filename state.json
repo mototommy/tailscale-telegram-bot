@@ -13,7 +13,7 @@
   },
   "7359208193870407": {
     "hostname": "kahovskaya-vinga",
-    "online": true
+    "online": false
   },
   "7635386184070217": {
     "hostname": "katerina",
@@ -89,7 +89,7 @@
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
-    "online": false
+    "online": true
   },
   "3311620947821172": {
     "hostname": "server",
