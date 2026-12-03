@@ -57,7 +57,7 @@
   },
   "2607795446324318": {
     "hostname": "nd-peremoga",
-    "online": true
+    "online": false
   },
   "6193989321035228": {
     "hostname": "nd-rekordnaya",
@@ -73,11 +73,11 @@
   },
   "8191401325606461": {
     "hostname": "nd-voznesenka",
-    "online": true
+    "online": false
   },
   "7990040390648104": {
     "hostname": "nd-zachinyaeva",
-    "online": true
+    "online": false
   },
   "7647199357383676": {
     "hostname": "olga",
