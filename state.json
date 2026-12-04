@@ -7,6 +7,10 @@
     "hostname": "dasha",
     "online": false
   },
+  "3234715380866754": {
+    "hostname": "github-ip-10-0-138-150",
+    "online": true
+  },
   "7560395719561169": {
     "hostname": "homepc",
     "online": false
@@ -85,7 +89,7 @@
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
-    "online": true
+    "online": false
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
