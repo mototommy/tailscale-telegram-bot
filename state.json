@@ -5,7 +5,7 @@
   },
   "7941260618337142": {
     "hostname": "dasha",
-    "online": false
+    "online": true
   },
   "7560395719561169": {
     "hostname": "homepc",
@@ -85,7 +85,7 @@
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
-    "online": true
+    "online": false
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
