@@ -73,7 +73,7 @@
   },
   "8191401325606461": {
     "hostname": "nd-voznesenka",
-    "online": true
+    "online": false
   },
   "7990040390648104": {
     "hostname": "nd-zachinyaeva",
@@ -85,7 +85,7 @@
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
-    "online": true
+    "online": false
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
