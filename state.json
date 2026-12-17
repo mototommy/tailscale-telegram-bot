@@ -5,11 +5,11 @@
   },
   "7941260618337142": {
     "hostname": "dasha",
-    "online": false
+    "online": true
   },
   "7560395719561169": {
     "hostname": "homepc",
-    "online": true
+    "online": false
   },
   "7359208193870407": {
     "hostname": "kahovskaya-vinga",
@@ -89,7 +89,7 @@
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
-    "online": false
+    "online": true
   },
   "3311620947821172": {
     "hostname": "server",
