@@ -1,7 +1,7 @@
 {
   "6941150186898486": {
     "hostname": "a-vinga",
-    "online": false
+    "online": true
   },
   "7941260618337142": {
     "hostname": "dasha",
@@ -41,7 +41,7 @@
   },
   "7728720286146312": {
     "hostname": "nd-kashyrka",
-    "online": false
+    "online": true
   },
   "3094700520725503": {
     "hostname": "nd-kosmichna",
