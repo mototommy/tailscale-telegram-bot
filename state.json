@@ -7,6 +7,10 @@
     "hostname": "dasha",
     "online": false
   },
+  "5890615111442426": {
+    "hostname": "github-runnervmee2he",
+    "online": true
+  },
   "7560395719561169": {
     "hostname": "homepc",
     "online": false
@@ -89,7 +93,7 @@
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
-    "online": false
+    "online": true
   },
   "3311620947821172": {
     "hostname": "server",
