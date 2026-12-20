@@ -33,7 +33,7 @@
   },
   "37769879082133": {
     "hostname": "nd-istomina",
-    "online": true
+    "online": false
   },
   "5160813177937588": {
     "hostname": "nd-kahovskaya",
@@ -41,7 +41,7 @@
   },
   "7728720286146312": {
     "hostname": "nd-kashyrka",
-    "online": false
+    "online": true
   },
   "3094700520725503": {
     "hostname": "nd-kosmichna",
