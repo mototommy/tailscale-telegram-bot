@@ -1,7 +1,7 @@
 {
   "6941150186898486": {
     "hostname": "a-vinga",
-    "online": false
+    "online": true
   },
   "7941260618337142": {
     "hostname": "dasha",
@@ -89,7 +89,7 @@
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
-    "online": true
+    "online": false
   },
   "3311620947821172": {
     "hostname": "server",
