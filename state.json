@@ -9,7 +9,7 @@
   },
   "7560395719561169": {
     "hostname": "homepc",
-    "online": true
+    "online": false
   },
   "7359208193870407": {
     "hostname": "kahovskaya-vinga",
@@ -33,7 +33,7 @@
   },
   "37769879082133": {
     "hostname": "nd-istomina",
-    "online": true
+    "online": false
   },
   "5160813177937588": {
     "hostname": "nd-kahovskaya",
