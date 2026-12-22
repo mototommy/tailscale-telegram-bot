@@ -7,6 +7,10 @@
     "hostname": "dasha",
     "online": false
   },
+  "1701843113193405": {
+    "hostname": "github-runnervmee2he",
+    "online": true
+  },
   "7560395719561169": {
     "hostname": "homepc",
     "online": false
@@ -121,6 +125,6 @@
   },
   "3515037712485333": {
     "hostname": "tit-voznesenka",
-    "online": true
+    "online": false
   }
 }
