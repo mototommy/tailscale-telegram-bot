@@ -33,7 +33,7 @@
   },
   "37769879082133": {
     "hostname": "nd-istomina",
-    "online": true
+    "online": false
   },
   "5160813177937588": {
     "hostname": "nd-kahovskaya",
@@ -85,7 +85,7 @@
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
-    "online": false
+    "online": true
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
