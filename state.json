@@ -19,10 +19,6 @@
     "hostname": "katerina",
     "online": false
   },
-  "851299700119033": {
-    "hostname": "naftapos",
-    "online": true
-  },
   "7156098016045558": {
     "hostname": "natasha",
     "online": false
@@ -98,5 +94,9 @@
   "3311620947821172": {
     "hostname": "server",
     "online": false
+  },
+  "851299700119033": {
+    "hostname": "tit-kahovskaya",
+    "online": true
   }
 }
