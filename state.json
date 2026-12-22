@@ -98,5 +98,9 @@
   "851299700119033": {
     "hostname": "tit-kahovskaya",
     "online": false
+  },
+  "3763154701640890": {
+    "hostname": "tit-rekordnaya",
+    "online": true
   }
 }
