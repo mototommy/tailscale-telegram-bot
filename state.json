@@ -97,7 +97,7 @@
   },
   "8290458203155236": {
     "hostname": "tit-istomina",
-    "online": true
+    "online": false
   },
   "851299700119033": {
     "hostname": "tit-kahovskaya",
@@ -110,6 +110,10 @@
   "2459903498728998": {
     "hostname": "tit-kosmichna",
     "online": false
+  },
+  "8703511197504061": {
+    "hostname": "tit-metro",
+    "online": true
   },
   "3763154701640890": {
     "hostname": "tit-rekordnaya",
