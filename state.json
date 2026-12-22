@@ -99,9 +99,13 @@
     "hostname": "tit-kahovskaya",
     "online": false
   },
+  "7573358350263979": {
+    "hostname": "tit-kashyrka",
+    "online": true
+  },
   "2459903498728998": {
     "hostname": "tit-kosmichna",
-    "online": true
+    "online": false
   },
   "3763154701640890": {
     "hostname": "tit-rekordnaya",
