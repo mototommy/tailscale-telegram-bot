@@ -118,5 +118,9 @@
   "3763154701640890": {
     "hostname": "tit-rekordnaya",
     "online": false
+  },
+  "3515037712485333": {
+    "hostname": "tit-voznesenka",
+    "online": true
   }
 }
