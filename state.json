@@ -1,15 +1,11 @@
 {
   "6941150186898486": {
     "hostname": "a-vinga",
-    "online": false
+    "online": true
   },
   "7941260618337142": {
     "hostname": "dasha",
     "online": false
-  },
-  "8071301658436039": {
-    "hostname": "desktop-h5ouudt",
-    "online": true
   },
   "7560395719561169": {
     "hostname": "homepc",
@@ -29,6 +25,10 @@
   },
   "8127761822061452": {
     "hostname": "nd-aluminium",
+    "online": true
+  },
+  "8071301658436039": {
+    "hostname": "nd-charivna",
     "online": true
   },
   "80996627765074": {
