@@ -65,7 +65,7 @@
   },
   "2607795446324318": {
     "hostname": "nd-peremoga",
-    "online": true
+    "online": false
   },
   "6193989321035228": {
     "hostname": "nd-rekordnaya",
@@ -93,7 +93,7 @@
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
-    "online": false
+    "online": true
   },
   "6708618577178674": {
     "hostname": "poco-pad-m1",
