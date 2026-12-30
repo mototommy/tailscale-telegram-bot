@@ -5,7 +5,7 @@
   },
   "7941260618337142": {
     "hostname": "dasha",
-    "online": false
+    "online": true
   },
   "4638066769235551": {
     "hostname": "desktop-cmnqu7k",
@@ -57,7 +57,7 @@
   },
   "6945511726237968": {
     "hostname": "nd-metro",
-    "online": true
+    "online": false
   },
   "5094493598085253": {
     "hostname": "nd-mikhaylovka",
