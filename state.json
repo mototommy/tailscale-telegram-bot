@@ -33,7 +33,7 @@
   },
   "8071301658436039": {
     "hostname": "nd-charivna",
-    "online": false
+    "online": true
   },
   "80996627765074": {
     "hostname": "nd-dieselist",
@@ -81,7 +81,7 @@
   },
   "8191401325606461": {
     "hostname": "nd-voznesenka",
-    "online": true
+    "online": false
   },
   "7990040390648104": {
     "hostname": "nd-zachinyaeva",
@@ -89,7 +89,7 @@
   },
   "7647199357383676": {
     "hostname": "olga",
-    "online": false
+    "online": true
   },
   "7787249063783262": {
     "hostname": "oneplus-13s",
